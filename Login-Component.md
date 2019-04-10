@@ -26,5 +26,5 @@
 * `validUsername()` validates username input using `[(ngModel)]`, changes `uErrorMessage`
 * `validPassword()` validates username input using `[(ngModel)]`, changes `pErrorMessage`
 * `remember()' stores values in local storage if `rememberMe` is true
-* `login()` todo: add logic for logging in a user
+* `login()` gets users.
 * `submit()` combines validation(), remember(), and login()
