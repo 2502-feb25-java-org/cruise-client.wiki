@@ -1,5 +1,5 @@
-# Login Component
 # HTML
+## IDs:
 * `Login_card` for the whole card
 * `Login_card_body` for the 'body'
 * `username_label` label for username
