@@ -16,8 +16,9 @@
 ## Variables
 ### Strings
 * `username `2-way data bound to user input
-* `uErrorMessage`: Holds message for username error, changes from empty to a message
-* `pErrorMessage`: Holds message for password error, changes from empty to a message
+* `userErrMsg`: Holds message for username error, changes from empty to a message
+* `pwdErrMsg`: Holds message for password error, changes from empty to a message
+* `loginErrMsg` Msg for login err;
 * `rememberBox`: Holds the value of remember me checkbox
 
 ### Methods
